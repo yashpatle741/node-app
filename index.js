@@ -8,7 +8,7 @@ app.get("/", (req, res)=> {
             {
                 id: 1,
                 employeeName: "bantu",
-                employeeSalary: 7000
+                employeeSalary: 700
             },
             {
                 id: 2,
